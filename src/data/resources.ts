@@ -1,7 +1,7 @@
 /**
  * Free resources offered from the short-form videos. They are in French, like
  * the videos; the English home lists them too, flagged as French.
- * Short links (/cerveau, /app, /kit, /opencode) live in vercel.json for DMs.
+ * Short links (/cerveau, /app, /compta, /kit, /opencode) live in vercel.json for DMs.
  */
 export interface Resource {
   title: string;
@@ -12,6 +12,15 @@ export interface Resource {
 }
 
 export const RESOURCES: Resource[] = [
+  {
+    title: 'Assistant comptable IA',
+    tagline: {
+      en: 'Eight steps for an AI agent that fetches your invoices, files them and prepares your VAT return.',
+      fr: 'Les 8 étapes pour qu’un agent IA récupère tes factures, les dépose chez ton comptable et prépare ta TVA.',
+    },
+    href: '/fr/compta-ia/',
+    kind: 'guide',
+  },
   {
     title: 'Checklist app Claude',
     tagline: {

@@ -35,6 +35,11 @@
       "source": "/app{/}?",
       "destination": "/fr/checklist-app-claude/",
       "permanent": false
+    },
+    {
+      "source": "/compta{/}?",
+      "destination": "/fr/compta-ia/",
+      "permanent": false
     }
   ],
   "headers": [
