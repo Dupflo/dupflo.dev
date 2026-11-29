@@ -16,6 +16,59 @@ Mon installation : **Mistral Vibe** (agent) avec le modèle **GLM 5.3 Flash**, u
 
 ---
 
+## Le prompt « magique » à copier-coller
+
+Il ne fait pas ta compta tout seul : il fait avancer ton agent **étape par étape**, et te dit à chaque fois ce que tu dois faire de ton côté. Remplace ce qui est entre crochets, colle-le dans ton agent (Mistral Vibe, Claude Code, Codex…), et réponds-lui « ok » pour passer à l'étape suivante.
+
+```text
+Tu vas devenir mon assistant comptable. Tu prépares, je valide : tu n'envoies rien,
+ne paies rien et ne modifies aucune coordonnée bancaire sans mon accord explicite.
+
+Mes outils :
+- Logiciel comptable / expert-comptable en ligne : [TON LOGICIEL, ex. Dougs, Pennylane, Indy]
+- Compte pro : [TA BANQUE, ex. Shine, Qonto]
+- Boîte mail où arrivent les factures : [TA BOÎTE MAIL, ex. Gmail]
+- Régime de TVA : [mensuel / trimestriel / franchise en base]
+
+On avance étape par étape. À chaque étape, dis-moi ce que tu as fait, ce qui bloque
+et ce que JE dois faire, puis attends mon « ok » avant la suivante.
+
+1. Le dossier : crée un dossier compta/ dans mon second cerveau, avec un registre
+   fournisseurs.md et un dossier de travail temporaire pour les pièces.
+2. Le navigateur : vérifie que tu peux piloter un navigateur (Playwright).
+   Sinon, dis-moi quoi installer et comment.
+3. Les accès : explique-moi comment ranger mes mots de passe dans le trousseau de mon
+   ordinateur, et écris un petit script pour les lire au moment de la connexion.
+   C'est moi qui saisis chaque mot de passe : ne me le demande jamais dans la conversation.
+4. L'inventaire : connecte-toi à mon logiciel comptable (et à mon compte pro si besoin),
+   liste les opérations des 2 derniers mois qui n'ont pas de justificatif,
+   et regroupe-les par fournisseur.
+5. Pour chaque fournisseur, trouve où est la facture : dans mes mails (pièce jointe
+   ou lien) ou dans son espace client. Note dans le registre : où la trouver, l'adresse
+   du site, ce qui bloque (captcha, double authentification) et l'accès à ranger.
+6. Donne-moi la liste des accès qu'il me reste à ranger dans le trousseau,
+   fournisseur par fournisseur, et attends que je les aie ajoutés.
+7. Le test : sur UN seul fournisseur, télécharge la facture, vérifie fournisseur, date
+   et montant, dépose-la dans mon logiciel comptable et associe-la au bon paiement
+   (montant de la facture = montant de l'opération). Montre-moi une capture comme preuve.
+8. La fiche : écris ce qui a marché et ce qui a raté dans une fiche réutilisable
+   (une skill par tâche : télécharger les factures, les déposer).
+9. Ensuite seulement, étends aux autres fournisseurs, puis propose-moi une passe
+   automatique chaque semaine, avec un rapport : ✅ déposée, 📥 récupérée non déposée,
+   ⚠️ échec + raison, et la liste des décisions qui me reviennent.
+10. La TVA, en dernier, quand tout le reste tourne : reprends les chiffres dans mon
+    logiciel comptable (jamais recalculés à la main), remplis la déclaration, compare
+    chaque ligne avec le logiciel et arrête-toi avant l'envoi pour que je valide.
+
+Règles permanentes : aucune pièce gardée après le dépôt, aucun mot de passe écrit dans
+un fichier ou dans la conversation, et tu t'arrêtes pour me demander dès qu'un chiffre
+ne colle pas.
+```
+
+La suite détaille chaque étape : l'objectif, l'outil gratuit et le piège que j'ai rencontré.
+
+---
+
 ## 1. Le second cerveau — là où vivent ses procédures
 
 - **Objectif :** un dossier où chaque tâche réussie devient une fiche (une *skill*) que l'agent relit la fois suivante.
@@ -68,7 +121,10 @@ Mon installation : **Mistral Vibe** (agent) avec le modèle **GLM 5.3 Flash**, u
 
 ## Ce qu'il faut savoir avant de te lancer
 
-- **Tes données passent par le modèle.** Factures, montants, pages des impôts : tout ce que l'agent lit part chez le fournisseur du modèle. Sur un plan gratuit, vérifie dans les conditions si tes conversations servent à l'entraîner, et désactive-le si c'est possible.
+- **Tes données passent par le modèle.** Factures, montants, pages des impôts : tout ce que l'agent lit part chez le fournisseur du modèle. Sur le plan gratuit de Mistral, tes conversations servent **par défaut** à entraîner ses modèles, et sont gardées tant que tu ne les supprimes pas. Ce que je fais :
+  1. **Couper l'entraînement** : Settings → Data & Account Controls → décocher « Enable data sharing ».
+  2. **Supprimer la conversation** après chaque passe (elle est effacée après un court délai de grâce, selon Mistral).
+  3. Savoir que **la rétention zéro n'existe pas en gratuit** : chez Mistral, elle est réservée aux appels d'API payants à l'usage, sur demande, et Mistral garde de toute façon de quoi surveiller les abus et répondre à la loi.
 - **Commence petit.** Un seul fournisseur, puis la passe hebdo, puis seulement la TVA. La déclaration est le dernier étage, pas le premier.
 - **Tu restes responsable.** Ce que l'agent dépose aux impôts, c'est toi qui le signes.
 
