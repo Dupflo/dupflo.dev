@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DaAcGX9IO14/
 date: 2026-06-25
 thumbnail: ../../assets/videos/2026-06-25-leur-pub-disait-40-leur-propre-code-disait-0.jpg
-views: 44663
-likes: 1380
+views: 44664
+likes: 1379
 sourceId: "17916944697401516"
 ---
