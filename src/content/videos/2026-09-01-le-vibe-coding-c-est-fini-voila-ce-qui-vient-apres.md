@@ -5,6 +5,6 @@ url: https://www.instagram.com/reel/DcwE2GxgzKn/
 date: 2026-09-01
 thumbnail: ../../assets/videos/2026-09-01-le-vibe-coding-c-est-fini-voila-ce-qui-vient-apres.jpg
 views: 8161
-likes: 190
+likes: 189
 sourceId: "18140272942586073"
 ---
