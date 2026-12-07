@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/Dgg-xXho3c7/
 date: 2026-12-04
 thumbnail: ../../assets/videos/2026-12-04-ton-ia-invente-quand-elle-ne-sait-pas.jpg
-views: 339
+views: 347
 likes: 6
 sourceId: "18065062604662436"
 ---
