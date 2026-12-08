@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DYPBNK0I01A/
 date: 2026-05-12
 thumbnail: ../../assets/videos/2026-05-12-partie-3-je-developpe-l-agentic-os-de-mikecodeur.jpg
-views: 397
-likes: 1
+views: 398
+likes: 2
 sourceId: "18114767941703225"
 ---
