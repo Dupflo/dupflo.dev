@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DGS8lnCIm2T/
 date: 2025-02-20
 thumbnail: ../../assets/videos/2025-02-20-tu-veux-apprendre-a-coder-avec-next-js-react-js-633999.jpg
-views: 30
+views: 33
 likes: 4
 sourceId: "18025237583633999"
 ---

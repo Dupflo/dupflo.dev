@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DbnZ7IFIlgv/
 date: 2026-08-04
 thumbnail: ../../assets/videos/2026-08-04-la-memoire-de-ton-ia-ne-lui-appartient-pas.jpg
-views: 5767
+views: 5768
 likes: 82
 sourceId: "17989825140001967"
 ---
