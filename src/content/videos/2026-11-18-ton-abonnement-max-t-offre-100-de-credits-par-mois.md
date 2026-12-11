@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/Df334mKgAaJ/
 date: 2026-11-18
 thumbnail: ../../assets/videos/2026-11-18-ton-abonnement-max-t-offre-100-de-credits-par-mois.jpg
-views: 2634
+views: 2637
 likes: 20
 sourceId: "18083691380725788"
 ---

@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DbVa_cBIkP-/
 date: 2026-07-28
 thumbnail: ../../assets/videos/2026-07-28-tu-ecoutes-ma-voix-depuis-le-debut-de-cette-video-sauf-que-j.jpg
-views: 86346
+views: 86347
 likes: 1823
 sourceId: "17877863661511529"
 ---
