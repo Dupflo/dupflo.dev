@@ -5,6 +5,6 @@ url: https://www.instagram.com/reel/DZ5ouzgIKC9/
 date: 2026-06-22
 thumbnail: ../../assets/videos/2026-06-22-tu-n-as-pas-besoin-d-un-serveur-ni-de-50-mac-mini-pour-autom.jpg
 views: 1945
-likes: 20
+likes: 19
 sourceId: "17903257989447836"
 ---
