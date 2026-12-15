@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DdInDmqtO4A/
 date: 2026-09-11
 thumbnail: ../../assets/videos/2026-09-11-il-n-a-pas-genere-l-image-il-l-a-peinte.jpg
-views: 48936
-likes: 450
+views: 48937
+likes: 449
 sourceId: "18215281525350366"
 ---
