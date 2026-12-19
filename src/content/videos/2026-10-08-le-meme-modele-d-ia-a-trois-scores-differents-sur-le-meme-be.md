@@ -5,6 +5,6 @@ url: https://www.instagram.com/reel/DePSJd6IWsV/
 date: 2026-10-08
 thumbnail: ../../assets/videos/2026-10-08-le-meme-modele-d-ia-a-trois-scores-differents-sur-le-meme-be.jpg
 views: 1762
-likes: 10
+likes: 9
 sourceId: "17990090183865767"
 ---

@@ -5,6 +5,6 @@ url: https://www.instagram.com/reel/DfmBK7aSj6q/
 date: 2026-11-11
 thumbnail: ../../assets/videos/2026-11-11-video-ia-gratuite-dans-claude-pendant-3-jours.jpg
 views: 1954
-likes: 14
+likes: 13
 sourceId: "18393365743231026"
 ---
