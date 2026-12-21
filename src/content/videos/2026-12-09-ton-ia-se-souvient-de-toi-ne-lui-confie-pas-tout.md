@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DgvPdJ8ALv_/
 date: 2026-12-09
 thumbnail: ../../assets/videos/2026-12-09-ton-ia-se-souvient-de-toi-ne-lui-confie-pas-tout.jpg
-views: 202
-likes: 3
+views: 210
+likes: 4
 sourceId: "17949180243361797"
 ---

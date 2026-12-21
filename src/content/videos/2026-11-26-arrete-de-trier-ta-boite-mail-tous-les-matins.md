@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DgN_SKDNuYL/
 date: 2026-11-26
 thumbnail: ../../assets/videos/2026-11-26-arrete-de-trier-ta-boite-mail-tous-les-matins.jpg
-views: 731
-likes: 5
+views: 736
+likes: 6
 sourceId: "17982440312925235"
 ---
