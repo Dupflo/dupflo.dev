@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/DfSXqPXBGqW/
 date: 2026-11-03
 thumbnail: ../../assets/videos/2026-11-03-anthropic-a-quitte-git-toi-garde-le.jpg
-views: 2811
+views: 2812
 likes: 30
 sourceId: "18108383444643734"
 ---
