@@ -4,7 +4,7 @@ platform: instagram
 url: https://www.instagram.com/reel/Dg5wuiUg1pl/
 date: 2026-12-13
 thumbnail: ../../assets/videos/2026-12-13-ton-ia-ne-lit-pas-tes-500-pages-elle-en-pioche-3-passages.jpg
-views: 639
-likes: 4
+views: 642
+likes: 5
 sourceId: "17939199387148089"
 ---
